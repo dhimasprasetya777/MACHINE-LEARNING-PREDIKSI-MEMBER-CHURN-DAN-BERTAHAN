@@ -1,0 +1,2 @@
+# MACHINE-LEARNING-PREDIKSI-MEMBER-CHURN-DAN-BERTAHAN
+Tugas besar machine learning 
