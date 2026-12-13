@@ -100,42 +100,6 @@ gym-churn-app/
 
 > ⚠️ Versi scikit-learn dipatok `1.6.1` agar sama dengan saat training di Colab. Versi berbeda dapat menimbulkan peringatan atau hasil yang tidak valid saat memuat model.
 
-## 📄 Format CSV untuk Prediksi Batch
-
-File CSV harus memiliki kolom berikut (nama kolom harus persis sama):
-
-```text
-gender, Near_Location, Partner, Promo_friends, Phone, Contract_period,
-Group_visits, Age, Avg_additional_charges_total, Month_to_end_contract,
-Lifetime, Avg_class_frequency_total, Avg_class_frequency_current_month
-```
-
-Contoh isi file:
-
-```csv
-gender,Near_Location,Partner,Promo_friends,Phone,Contract_period,Group_visits,Age,Avg_additional_charges_total,Month_to_end_contract,Lifetime,Avg_class_frequency_total,Avg_class_frequency_current_month
-1,1,0,0,1,1,0,29,135.0,1.0,3,1.8,1.7
-0,1,1,1,1,12,1,31,200.5,11.0,7,2.4,2.5
-```
-
-## ☁️ Deploy Gratis (Opsional)
-
-1. Push repository ini ke GitHub.
-2. Buka [share.streamlit.io](https://share.streamlit.io) dan hubungkan dengan akun GitHub.
-3. Pilih repository ini, lalu tentukan `app.py` sebagai *main file*.
-4. Klik **Deploy**.
-
-## 📤 Upload ke GitHub
-
-```bash
-git init
-git add .
-git commit -m "Aplikasi prediksi churn member gym"
-git branch -M main
-git remote add origin https://github.com/USERNAME/NAMA-REPO.git
-git push -u origin main
-```
-
 ## 👤 Author
 
 - **Nama** : DHIMAS AJIE EKA PRASETYA
