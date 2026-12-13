@@ -138,9 +138,9 @@ git push -u origin main
 
 ## 👤 Author
 
-- **Nama** : _isi nama kamu_
-- **NIM** : _isi NIM kamu_
-- **Mata Kuliah** : _isi mata kuliah_
+- **Nama** : DHIMAS AJIE EKA PRASETYA
+- **NIM** : 202343501601
+- **Mata Kuliah** : MACHINE LEARNING
 
 ---
 
